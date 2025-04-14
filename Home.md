@@ -120,7 +120,7 @@ Contributions are welcome! To contribute:
     ```bash
     git checkout -b feature-name
     ```
--Commit changes:
+- Commit changes:
     ```bash
     git commit -m "Add feature name"
     ```
